@@ -1,0 +1,11 @@
+{
+  "name": "NextGen Home Solutions | Home Visualizer",
+  "short_name": "NextGen Visualizer",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#004b87",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
